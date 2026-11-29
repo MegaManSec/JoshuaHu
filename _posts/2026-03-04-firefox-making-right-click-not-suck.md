@@ -34,6 +34,12 @@ Set the following to `false` in `about:config`:
 * `extensions.formautofill.creditCards.enabled` -- Disables credit card/payment method autofill and removes the associated menu/button that sometimes appears in forms.
 * `widget.macos.native-context-menus` -- Turns off native macOS context menus so Firefox uses its own menus. This removes the "Services" button.
 * `print.enabled` -- Completely disables Firefox' printing UI and capabilities, which also removes the "Print" and "Print Selection..." buttons. Don't want to remove this functionality? See [my next post](https://joshua.hu/firefox-making-right-click-not-suck-even-more-with-userchrome).
+* `browser.tabs.splitView.enabled` -- Disables Split View, removing the "Open Link in Split View" button.
+* `privacy.userContext.enabled` -- Disables Container Tabs, removing the "Open Link in New Container Tab" button.
+* `browser.mini-window.enabled` -- Disables Mini Window, removing the "Move Section to Mini Window" button.
+* `identity.fxaccounts.enabled` -- Disables Firefox Accounts (and with it, Sync), which also removes the "Send to Device" / "Send to Mobile" and "Send Link to Device" / "Send Link to Mobile" buttons. Don't want to remove this functionality? See [my next post](https://joshua.hu/firefox-making-right-click-not-suck-even-more-with-userchrome).
+
+_Edit (November 2026): since writing this post, Firefox has added even more buttons that I will never click. The last four settings above get rid of them._
 
 How do we look now?
 
