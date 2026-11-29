@@ -57,7 +57,7 @@ By the way, if you want to do the same thing with "Copy Clean Link to Highlight"
 #context-copy-clean-link-to-highlight[disabled=true] {
   display: none !important;
 }
-#contentAreaContextMenu:has(#context-copy-clean-link-to-highlight:not([disabled=true])) #copy-link-to-highlight {
+#contentAreaContextMenu:has(#context-copy-clean-link-to-highlight:not([disabled=true])) #context-copy-link-to-highlight {
   display: none !important;
 }
 ```

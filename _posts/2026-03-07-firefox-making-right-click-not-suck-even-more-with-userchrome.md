@@ -17,6 +17,8 @@ My post concluded (the technical section) that the remaining useless buttons lik
 
 Note: there are a couple of hidden menu items that didn't show up in my previous post. For example, I also needed to hide several separators, since otherwise I would be left with stray divider lines. Among the actual menus, I've also hidden `Email Video...` and `Take Snapshot...`, which show up when you right-click an embedded video.
 
+_Edit (November 2026): Firefox has since added four more buttons I will never click: "Open Link in Split View", "Open Link in New Container Tab", "Move Section to Mini Window", and "Send to Device" (which says "Send to Mobile" unless Firefox Sync is connected to another computer). The CSS below now hides those too, along with the separator above "Send to Device" -- otherwise, you're left with a stray divider line._
+
 | <img src="/files/email-video.png" alt="Video right-click annoying buttons" width="300"> |
 |:--:|
 | *Right-clicking on a video before making the userChrome.css changes* |
@@ -32,20 +34,35 @@ First, we navigate to `about:profiles`, and find the "*Root Directory*" of the p
 /* Copy Clean Link */
 #context-stripOnShareLink,
 
-/* Send Link to Device */
+/* Send Link to Device (or "Send Link to Mobile") */
 #context-sendlinktodevice,
-
-/* Translate Selection to ... */
-#context-translate-selection,
-
-/* Separator below "Translate Selection to ... */
-#frame-sep,
 
 /* Separator above "Send Link to Device" */
 #context-sep-sendlinktodevice,
 
-/* Print Selection... */
+/* Send to Device (or "Send to Mobile") */
+#context-sendpagetodevice,
+
+/* Separator above "Send to Device" */
+#context-sep-sendpagetodevice,
+
+/* Open Link in Split View */
+#context-openlinkinsplitview,
+
+/* Open Link in New Container Tab */
+#context-openlinkinusercontext-menu,
+
+/* Move Section to Mini Window */
+#context-use-mini-window,
+
+/* Print Selection… */
 #context-print-selection,
+
+/* Translate Selection to … */
+#context-translate-selection,
+
+/* Separator below "Translate Selection to …" */
+#frame-sep,
 
 /* Take Screenshot */
 #context-take-screenshot,
@@ -53,7 +70,7 @@ First, we navigate to `about:profiles`, and find the "*Root Directory*" of the p
 /* Separator below "Take Screenshot" */
 #context-sep-screenshots,
 
-/* Separator above "Copy Link [..]" */
+/* Separator above "Copy Link to Highlight" */
 #context-sep-selectall,
 
 /* Copy Link to Highlight */
@@ -65,16 +82,16 @@ First, we navigate to `about:profiles`, and find the "*Root Directory*" of the p
 /* Inspect Accessibility Properties */
 #context-inspect-a11y,
 
-/* Email Video... */
+/* Email Video… */
 #context-sendvideo,
 
-/* Bookmark Link... */
+/* Bookmark Link… */
 #context-bookmarklink,
 
-/* Save Link As... */
+/* Save Link As… */
 #context-savelink,
 
-/* Email Image... */
+/* Email Image… */
 #context-sendimage,
 
 /* Set Image as Desktop Background… */
@@ -83,7 +100,7 @@ First, we navigate to `about:profiles`, and find the "*Root Directory*" of the p
 /* Separator above "Set Image as Desktop Background…" */
 #context-sep-setbackground,
 
-/* Bookmark Page... */
+/* Bookmark Page… */
 #context-bookmarkpage,
 
 /* Separator for spelling-related items */
@@ -125,7 +142,7 @@ That's quite a task. You'd think ChatGPT could produce the right CSS selectors i
 |:--:|
 | *ChatGPT 5.4 Thinking, unable to discover `context-video-saveimage` corresponding to "Take Snapshot..."* |
 
-Alternatively, you can match the IDs from [browser-context.inc](https://github.com/mozilla-firefox/firefox/blob/master/browser/base/content/browser-context.inc) to the button texts in [browserContext.ftl](https://github.com/mozilla-firefox/firefox/blob/master/browser/locales/en-US/browser/browserContext.ftl). But most users would never think to do that, because none of this is documented in a user-facing way.
+Alternatively, you can match the IDs from [browser-context.inc.xhtml](https://github.com/mozilla-firefox/firefox/blob/main/browser/base/content/browser-context.inc.xhtml) to the button texts in [browserContext.ftl](https://github.com/mozilla-firefox/firefox/blob/main/browser/locales/en-US/browser/browserContext.ftl). But most users would never think to do that, because none of this is documented in a user-facing way.
 
 # Further thoughts
 
