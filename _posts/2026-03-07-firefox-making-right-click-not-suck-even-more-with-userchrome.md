@@ -85,6 +85,9 @@ First, we navigate to `about:profiles`, and find the "*Root Directory*" of the p
 /* Email Video… */
 #context-sendvideo,
 
+/* Take Snapshot… */
+#context-video-saveimage,
+
 /* Bookmark Link… */
 #context-bookmarklink,
 
