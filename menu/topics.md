@@ -54,6 +54,7 @@ Debugging writeups from the web's plumbing: HTTP/2 breakage in intercepting prox
 * [Making Firefox's right-click not suck, even more, with userChrome.css](https://joshua.hu/firefox-making-right-click-not-suck-even-more-with-userchrome)
 * [Always 'Copy Clean Link' when possible on Firefox, with userChrome.css](https://joshua.hu/firefox-always-copy-clean-link-url-userchrome-css)
 * [Firefox's microphone flickering on and off on macOS](https://joshua.hu/firefox-macos-microphone-flickering-prefer-voice-stream-with-processing)
+* [Firefox's QR code dialog should close when you click outside it](https://joshua.hu/firefox-qr-code-dialog-close-click-outside)
 
 # FreeBSD, Macs, and hardened networking
 
