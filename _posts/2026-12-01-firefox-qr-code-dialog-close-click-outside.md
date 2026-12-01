@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Firefox's QR code dialog should close when you click outside it"
+title: "Quick UX note: Firefox's QR code dialog should close when you click outside it"
 tags: [firefox, browsers]
 description: "Firefox's QR code dialog only closes with Esc or a tiny X on the other side of the screen. Clicking anywhere outside it should close it too."
 ---
