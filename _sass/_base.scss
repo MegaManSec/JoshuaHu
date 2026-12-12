@@ -141,6 +141,7 @@ table:has(img, video) {
 
   img {
     border: 1px solid $hairline-color;
+    box-sizing: border-box;
   }
 }
 
