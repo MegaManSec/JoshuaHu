@@ -72,7 +72,7 @@ When I reported the domains, Cloudflare named the upstream host as AS214351 (`ab
 
 Update (December the 15th): So far, Hostelworld has denied any breach, and keeps implying that the data leaked from individual properties -- hundreds of them, all at the same time. Yeah, right.
 
-They did, however, edit their help article "[How can I stay safe online when I travel?](https://hwhelp.hostelworldgroup.com/hc/en-us/articles/7506930088348-How-can-I-stay-safe-online-when-I-travel)" today. It used to warn about "unsolicited emails from people posing as Hostelworld"; now it's "unsolicited emails or WhatsApps from people posing as Hostelworld, or the hostel". Their separate page "[What should I do if a hostel contacts me on WhatsApp?](https://hwhelp.hostelworldgroup.com/hc/en-us/articles/24179336320028-What-should-I-do-if-a-hostel-contacts-me-on-WhatsApp)" dates from December the 11th, 2025, almost exactly a year before these messages started.
+They did, however, edit their help article "[How can I stay safe online when I travel?](https://hwhelp.hostelworldgroup.com/hc/en-us/articles/7506930088348-How-can-I-stay-safe-online-when-I-travel)" today. It used to warn about "unsolicited emails from people posing as Hostelworld"; now it's "unsolicited emails or WhatsApps from people posing as Hostelworld, or the hostel".
 
 | <img src="/files/hw-help-page-diff.jpg" alt="Side-by-side comparison of Hostelworld's 'How can I stay safe online when I travel?' help article: the current version warns about 'emails or WhatsApps' from people posing as Hostelworld or the hostel, while the October 2025 version only mentions emails" width="800"> |
 |:--:|
