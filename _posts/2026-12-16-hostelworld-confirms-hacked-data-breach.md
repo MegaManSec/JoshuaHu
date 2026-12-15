@@ -36,6 +36,8 @@ details were involved.
 
 "A *Hostelworld* IT security weakness". Not some hostel's front desk, not a channel manager, and not a receptionist who opened the wrong attachment. Hostelworld. Surprise!
 
+The data matches, too: name, email address and phone number are exactly what the scammers' fake payment page came pre-filled with, and the property is right there in their WhatsApp messages. Those messages also have the exact arrival *and* departure dates, though, which Hostelworld's email boils down to "the date of their booking".
+
 It goes on:
 
 ```
