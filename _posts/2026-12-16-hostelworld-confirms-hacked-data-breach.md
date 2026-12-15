@@ -139,6 +139,20 @@ And to top it all off, the security engineer un-added me on LinkedIn yesterday e
 
 ---
 
+So, all of that in order (times are CET):
+
+- **Thursday, December the 10th:** somebody exploits the "weakness", according to Hostelworld.
+- **Saturday the 12th:** guests start getting the WhatsApp messages, and the first Hostelworld-lookalike domains get registered.
+- **Sunday the 13th, 9:28 PM:** I message one of Hostelworld's security engineers on LinkedIn, who asks for "a bit of context".
+- **Sunday the 13th, 11:10 PM:** "I'll start an investigation on our side".
+- **Monday the 14th, 1:48 AM:** I email everything I have to their security team. Nothing.
+- **Tuesday the 15th, 1:24 AM:** I publish [the first post](https://joshua.hu/hostelworld-data-breach-hacked-whatsapp-scam).
+- **Tuesday the 15th, morning:** the CEO steps down, with immediate effect.
+- **Tuesday the 15th, 11:17 AM:** customer service tells me that their investigation "has not identified Hostelworld's systems as the source".
+- **Tuesday the 15th, evening:** the security engineer un-adds me on LinkedIn, and I get to read the email which says that it was Hostelworld after all.
+
+---
+
 So, what we still don't know:
 
 - When did they actually find out?
