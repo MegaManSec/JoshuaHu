@@ -186,7 +186,6 @@ def main() -> int:
     pages = [
         p for p in sorted(site_dir.rglob("*.html"))
         if not (set(p.relative_to(site_dir).parts[:-1]) & SKIP_DIRS)
-        and 'http-equiv="refresh"' not in p.read_text(encoding="utf-8", errors="replace")
     ]
     if not pages:
         print(f"error: no HTML pages found in {site_dir}", file=sys.stderr)
