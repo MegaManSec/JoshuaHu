@@ -85,6 +85,22 @@ caused.
 
 Yes, do tell your guests to contact Hostelworld's support. We'll get to what they've been saying in a moment.
 
+Guests have now started getting an email, too. It's pretty much the same thing:
+
+```
+We are writing to make you aware of a recent data security incident that
+impacted your booking.
+
+What happened
+On Thursday 10th December an unauthorised third party exploited a
+Hostelworld IT security weakness connected to your booking.
+
+Following technical assessment of our logs by our IT security team, once the
+issue was identified the security weakness was resolved within hours.
+```
+
+Same "within hours", and still not a word about *when*.
+
 ---
 
 So, reading that, you'd think that their security team caught this on Thursday the 10th and had it fixed within a few hours, right? That's how I read it the first time, too.
@@ -150,6 +166,7 @@ So, all of that in order (times are CET):
 - **Tuesday the 15th, morning:** the CEO steps down, with immediate effect.
 - **Tuesday the 15th, 11:17 AM:** customer service tells me that their investigation "has not identified Hostelworld's systems as the source".
 - **Tuesday the 15th, evening:** the security engineer un-adds me on LinkedIn, and I get to read the email which says that it was Hostelworld after all.
+- **By Wednesday the 16th:** guests have started getting emails from Hostelworld about it, too.
 
 ---
 
