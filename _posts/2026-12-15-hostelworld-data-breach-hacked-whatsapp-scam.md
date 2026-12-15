@@ -64,9 +64,16 @@ For the technical people:
 
 The WhatsApp messages people have reported came from business accounts named "VIVA 1A IPS" (also reported as "VICA A1 IPS"), "Oftalmodiagnose", "Bliss Medical Center", "B Life" and "Cooperativa Guadalupana", on Brazilian (+55), Colombian (+57), Mexican and Guatemalan numbers. VIVA 1A IPS and Cooperativa Guadalupana are the names of a real Colombian healthcare provider and a real Guatemalan credit cooperative, so those accounts are probably hijacked, or just borrowing the names.
 
-The lure domains are all `.com`, all registered through Key-Systems between December the 13th and 15th (often several in the same second), and all fronted by Cloudflare; the links usually point to a `reservation.` subdomain. These are the ones I've found so far:
+The Hostelworld-lookalike domains are all `.com`, all registered through Key-Systems between December the 12th and 15th (often several in the same second), and all but one are behind Cloudflare; the links usually point to a `reservation.` subdomain. These are the ones I've found so far:
 
 ```
+hosteworld-secureds[.]com
+hostlworld-guestdetails[.]com
+updates-hostelwords[.]com
+hostelsworksecured[.]com
+hostelsword-secured[.]com
+renet-hostersworld[.]com
+hostelworlds-staysinfo[.]com
 secureds-hostelsword[.]com
 hostelword-websites[.]com
 hostewords-openbooked[.]com
@@ -78,10 +85,15 @@ hostelsword-infos[.]com
 hostelword-guestaprus[.]com
 hostelword-confirms[.]com
 hostelwords-updatsinfo[.]com
+hostelworlds-reservations[.]com
 hostelsworlds-preconfirms[.]com
+guest-hostelworld[.]com
+hostelsworld-protect[.]com
+secureds-hosteworlds[.]com
 updates-hostelworlde[.]com
 hostelsworlds-paymetsn[.]com
 hostelworld-preapruvs[.]com
+hostelworld-protectos[.]com
 updats-hostelworlds[.]com
 hostelworld-informations[.]com
 
@@ -91,11 +103,36 @@ hosteldworld-infoguest[.]com
 hosteldworlds-protects[.]com
 hostelworldl-confirms[.]com
 hostelswolrds-reservsd[.]com
+info-hostelsworld[.]com
 ```
 
-The last six show scanners a "please disable your VPN" page instead of the kit.
+The last seven show scanners a "please disable your VPN" page instead of the kit.
 
 Each victim gets their own link at `/<10-digit-token>/`; the tokens are random, so you can't find other victims' pages by enumerating them. The page is a kit branded "Reservation Manager", with a fake "Powered by Stripe" card form and a fake "support" chat that walks you through approving a "verification" in your banking app -- in other words, real-time OTP / 3-D Secure interception. The card details and the OTP get POSTed straight to `/api/request/log/` and `/api/request/notify/` on the same host; there's no real payment processor anywhere in the flow.
+
+The same `reservation.` setup also runs on generic-looking domains, registered from late November onwards and also flagged by Cloudflare as phishing. Those were used against guests of other hotels and hostels as well, so not all of them are necessarily about Hostelworld bookings:
+
+```
+guest-home-tw[.]com
+upinfo-guest-arrival[.]com
+infosec-arrival-stay[.]com
+guest-dash[.]com
+prearrival-guest-app[.]com
+guest-arrival-access[.]com
+verifusrooms[.]com
+confirmspaysoners[.]com
+updguest-visions[.]com
+preconfirm-stays[.]com
+rooms-confirmsid[.]com
+repayusconfrimars[.]com
+staysguestapruvs[.]com
+portal-guest-arrival[.]com
+sites-updatesguest[.]com
+finalcheksin[.]com
+stays-preconfirms[.]com
+verify-guestsdetails[.]com
+travelexplore-tw[.]com
+```
 
 When I reported the domains, Cloudflare named the upstream host as AS214351 (`abuse@as214351.com`) -- a network tracked as abuse-tolerant, "bulletproof" hosting, [registered to "DEAVAU / Artur Vovk"](https://bgp.tools/as/214351) (and, until a rename last month, "FEMO IT Solutions" / Defhost). [Silent Push](https://www.silentpush.com/blog/google-impersonation-domains-iofa/) currently has that same ASN running a 100-domain Google-impersonation cluster, and [PhishEye](https://phisheye.com/blog/stayhook-hotel-booking-phishing-cluster) ties it to a wider "hotel-booking" phishing cluster they call "StayHook": fake Booking.com checkout pages, pre-filled with real reservation data, delivered over WhatsApp (as Sekoia also reported). So, different kit, same infrastructure, same playbook-ish.
 
