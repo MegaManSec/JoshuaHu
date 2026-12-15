@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "It sure does seem like Hostelworld has had a data breach"
+title: "It sure does seem like Hostelworld has been hacked"
 tags: [security, hostelworld]
 description: "Hostelworld guests all over the world are getting WhatsApp messages with their real booking details. Too many, too far apart, all at once, for this to be a hundred separate hostels getting hacked."
 ---
@@ -19,7 +19,7 @@ This type of scam isn't new -- it's a standard phishing playbook: some accommoda
 
 This post is mostly speculation, and my observations, so far.
 
-It looks to me like this data is leaking from Hostelworld itself, not from individual hostels' systems being compromised. Going by in-real-life reports (hello!), Reddit, and Twitter, people are getting a message for every Hostelworld booking they have, including stays months away, all at once. To me, a(n alleged) security expert, there are simply too many people reporting the same issue at the same time, from all around the world, simultaneously, for this to be a coincidence, or for all of their local systems to be hacked.
+It looks to me like this a data breach from Hostelworld itself, not from individual hostels' systems being compromised. Going by in-real-life reports (hello!), Reddit ([1](https://www.reddit.com/r/solotravel/comments/1yjwt5a/possible_data_breach_from_hostelworld/), [2](https://www.reddit.com/r/hostels/comments/1yjqz3d/just_got_a_message_on_whatsapp_saying_i_need_to/), [3](https://www.reddit.com/r/hostels/comments/1yk2n0f/hostelworld_data_breach/), [4](https://www.reddit.com/r/travel/comments/1yk9yyb/scam_please_read/), [5](https://www.reddit.com/r/backpacking/comments/1yk9y9j/scam_please_read/), etc), and Twitter, people are getting a message for every Hostelworld booking they have, including stays months away, all at once. To me, a(n alleged) security expert, there are simply too many people reporting the same issue at the same time, from all around the world, simultaneously, for this to be a coincidence, or for all of their local systems to be hacked.
 
 The easy story -- and the one Hostelworld seems to be telling guests who email in -- is that individual hostels got phished, and the scammers pulled the bookings from there. A few things don't add up:
 
