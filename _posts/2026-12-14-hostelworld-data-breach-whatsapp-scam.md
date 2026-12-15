@@ -7,7 +7,7 @@ description: "Hostelworld guests all over the world are getting WhatsApp message
 
 If you've booked accommodation through Hostelworld recently and have started to get WhatsApp messages about it, asking you to pay some fee or risk your reservation being cancelled, you're not alone. Since December the 12th, people have been getting these messages with their real name, the real hostel they booked, and the exact dates of their stay, asking them to "confirm" their booking by entering their card details on some website. Obviously, this is a scam.
 
-| ![The fake Hostelworld "Reservation Manager" card-payment page the scam links to, styled like a Stripe checkout, on the lookalike domain hostelworld-webdetails.com](/files/hw-phish-card.png) |
+| <img src="/files/hw-phish-card.png" alt="The fake Hostelworld 'Reservation Manager' card-payment page the scam links to, styled like a Stripe checkout, on the lookalike domain hostelworld-webdetails.com" width="600"> |
 |:--:|
 | *The page victims are sent to.* |
 
@@ -28,7 +28,7 @@ The good news of all of this is that since the messages are being used to get yo
 
 In terms of the WhatsApp vector, I wouldn't read too much into it; it's cheaper to send scam WhatsApp messages than email these days, and after all, who ... reads their email these days, anyways? And the victims' email addresses are right there on the page they're sent to -- along with their name and phone number, all pre-filled from the booking:
 
-| ![The scam's "Enter your information" step, with the victim's email, name and phone already filled in from their real Hostelworld booking (redacted)](/files/hw-phish-info.png) |
+| <img src="/files/hw-phish-info.png" alt="The scam's 'Enter your information' step, with the victim's email, name and phone already filled in from their real Hostelworld booking (redacted)" width="600"> |
 |:--:|
 | *Before it ever asks for a card, the page already has your name, email and phone, pre-filled from the stolen booking.* |
 
@@ -38,13 +38,17 @@ When I first heard about this, I went and looked a bit more into the phishing do
 
 Thinking more about this whole thing, the phone number is the bit that really bugs me. Hostelworld makes it extremely difficult to even give them your number: your profile has no phone field, and there's no box for it at checkout. AFAICT there's exactly one place you ever hand it over -- a "help the hostel contact you" prompt that pops up once, after you've booked, and if you dismiss it, it's gone (and you have no way to edit it later).
 
-| ![The Hostelworld app's "Help the hostel contact you by adding some more info" sheet, showing a phone number field and an arrival-time dropdown](/files/phone-form.png) |
+| <img src="/files/phone-form.png" alt="The Hostelworld app's 'Help the hostel contact you by adding some more info' sheet, showing a phone number field and an arrival-time dropdown" width="350"> |
 |:--:|
 | *The one and only place to hand Hostelworld your phone number: after booking, easily missed, and entirely optional.* |
 
 So the number the scammers are texting people on is something you can barely even find on Hostelworld's own screens yourself. Whoever's got it reached somewhere a normal user just can't.
 
 Anyways, I won't pretend to know the full extent of what was leaked, or how -- we're just watching this from the outside, same as everyone. But the usual modus operandi of something like this isn't some clever hack of the core database; it's just that some customer-support account with broad access gets compromised or bribed, and someone quietly siphons the records out. [Coinbase disclosed almost exactly that in 2025](https://www.theregister.com/2025/05/21/coinbase_confirms_insider_breach_affects/), where overseas support agents were paid to hand over customer data; it happens quite often, in reality.
+
+To be fair, there is one version of "the hostels got hacked" I can't rule out. [Sekoia](https://www.sekoia.com/blog/phishing-campaigns-i-paid-twice-targeting-booking-com-hotels-and-customers) and [Microsoft](https://www.microsoft.com/en-us/security/blog/2025/03/13/phishing-campaign-impersonates-booking-com-delivers-a-suite-of-credential-stealing-malware/) have both written about groups that phish hotel staff to get malware onto front-desk computers (which gets around 2FA, since the browser is already logged in), and Sekoia says those logins then get sold on cybercrime forums. So hostels could have been compromised one by one over months, with one group buying up the access and sending everything out on the same day.
+
+The problem is scale: people are getting a message for every Hostelworld booking they have, which under that theory means every one of those hostels was compromised separately. Possible, but only Hostelworld's logs can say, and until then I still think it's Hostelworld itself.
 
 (An aside, for scale: Hostelworld is a listed company, and its [H1 2026 results](https://www.hostelworldgroup.com/~/media/Files/H/Hostelworld-v2/reports-and-presentations/2026-interim-results-announcement.pdf) report €52.2m of revenue -- on a profit for the period of €0.5m. That's a net margin of about 0.96%.)
 
