@@ -36,7 +36,7 @@ In terms of the WhatsApp vector, I wouldn't read too much into it; it's cheaper 
 |:--:|
 | *Before it ever asks for a card, the page already has your name, email and phone, pre-filled from the stolen booking.* |
 
-When I first heard about this, I went and looked a bit more into the phishing domains, reported them to Cloudflare and Google's Safe Browsing, and they were blocked within about 30 minutes (too late, of course, for everyone who'd already paid). I also tried to contact the security people at Hostelworld; their security team looks fairly new (going by LinkedIn, a few of them are about six months in), and while I got hold of an AppSec person, I've heard nothing back beyond the initial "please send an email to security@hostelworld.com".
+I tried to contact the security people at Hostelworld; their security team looks fairly new (going by LinkedIn, a few of them are about six months in), and while I got hold of an AppSec person, I've heard nothing back beyond the initial "please send an email to security@hostelworld.com".
 
 ---
 
