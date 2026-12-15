@@ -20,7 +20,7 @@ It looks to me like this data is leaking from Hostelworld itself, not from indiv
 The easy story -- and the one Hostelworld seems to be telling guests who email in -- is that individual hostels got phished, and the scammers pulled the bookings from there. A few things don't add up:
 
 - Victims have booked unrelated hostels, in different countries, weeks or months apart. The one thing they have in common is Hostelworld.
-- Hostels don't only take bookings through Hostelworld; most also sell beds through Booking.com, Expedia, or directly. If the hostels themselves had been hacked, those guests would be getting the messages too -- but as far as I've seen, it's only the Hostelworld bookings.
+- Most hostels also take bookings through Booking.com, Expedia, or directly, but as far as I've seen, only Hostelworld guests are getting these messages (although that isn't a given: the hostels' accounts on those other sites may just not have been hacked, or that may simply happen later).
 - Hostelworld forces two-factor authentication for properties to log in to the website and view customer data, so "a hostel's login got phished" is not impossible, but less likely.
 - The next theory is shared hostel software like a channel manager or Property Management System (PMS) leaking everyone at once. But I know for a fact that multiple of these properties are not transferring this information to any external resource like a PMS. Different hostels, different software (some with none at all!) all leaking the same thing.
 
