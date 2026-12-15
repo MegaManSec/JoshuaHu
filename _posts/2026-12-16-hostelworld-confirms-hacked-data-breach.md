@@ -7,7 +7,7 @@ description: "Hostelworld has told its properties that somebody exploited a weak
 
 I was right: Hostelworld was hacked.
 
-Last night, [I wrote about](https://joshua.hu/hostelworld-data-breach-hacked-whatsapp-scam) the WhatsApp scam messages that Hostelworld guests all over the world have been getting since Saturday, with their real name, the real hostel they booked, and the exact dates of their stay. My guess was that the data came from Hostelworld itself, and not from hundreds of completely unrelated hostels which all happened to get hacked at the same time. Hostelworld, on the other hand, kept implying that it was the hostels.
+Yesterday, [I wrote about](https://joshua.hu/hostelworld-data-breach-hacked-whatsapp-scam) the WhatsApp scam messages that Hostelworld guests all over the world have been getting since Saturday, with their real name, the real hostel they booked, and the exact dates of their stay. My guess was that the data came from Hostelworld itself, and not from hundreds of completely unrelated hostels which all happened to get hacked at the same time. Hostelworld, on the other hand, kept implying that it was the hostels.
 
 Well, they've now sent an email to their properties:
 
@@ -105,7 +105,7 @@ So either Hostelworld already knew, and didn't tell the people whose job it is t
 
 ---
 
-This is the bit that really annoys me, though. This is from Hostelworld's customer service, *this morning*, at 11:17 AM:
+This is the bit that really annoys me, though. This is from Hostelworld's customer service, *yesterday morning* (Tuesday the 15th), at 11:17 AM:
 
 | <img src="/files/hw-customer-service-email.png" alt="Email from Hostelworld Customer Service, dated December 15, 2026, 10:17 GMT, saying booking information can potentially be obtained from an accommodation's own systems or third-party channel managers, and that 'our investigation has not identified Hostelworld's systems as the source' (agent's name redacted)" width="800"> |
 |:--:|
@@ -115,25 +115,25 @@ This is the bit that really annoys me, though. This is from Hostelworld's custom
 >
 > We cannot therefore confirm how the sender obtained the information they used, but our investigation has not identified Hostelworld's systems as the source.
 
-That's five days after they got hacked, and more than a day after I'd sent their security team everything on a silver platter. And they're *still* telling people that it could be the hostels: small businesses, who did nothing wrong here, and who are the ones that have to deal with the angry guests. Guests blame the hostels, while the hostels frantically look for a leak from their side -- literally chasing wild geese, because they're being blamed not only by guests, but also by Hostelworld.
+That's five days after they got hacked, and more than a day after I'd sent their security team everything on a silver platter. And they were *still* telling people that it could be the hostels: small businesses, who did nothing wrong here, and who are the ones that have to deal with the angry guests. Guests blame the hostels, while the hostels frantically look for a leak from their side -- literally chasing wild geese, because they're being blamed not only by guests, but also by Hostelworld.
 
 And it wasn't just me. Properties which had emailed Hostelworld about this got the same thing: they'd investigated, they'd found nothing, and they implied that it was the property's own fault. Some of those replies even came from the "Data Protection Officer". Sounds serious, right? Nope: it was the same person who answers the normal customer service emails. `dataprotectionofficer@hostelworld.com`, which is the address that Hostelworld's own [data protection notice](https://www.hostelworld.com/legal/security-privacy/) tells you to contact, just opens a Zendesk ticket, which then gets answered by .. normal customer service.
 
-So, either the investigation really hadn't found anything by this morning, or it had, and customer service was sending this out anyway. I honestly don't know which one is worse. I don't blame the person who replied to me, who was presumably just told what to say; I'd love to know who told them to say it, though.
+So, either the investigation really hadn't found anything by yesterday morning, or it had, and customer service was sending this out anyway. I honestly don't know which one is worse. I don't blame the person who replied to me, who was presumably just told what to say; I'd love to know who told them to say it, though.
 
 ---
 
-And then there's the rest of today, because apparently all of that wasn't enough.
+And then there's the rest of yesterday, because apparently all of that wasn't enough.
 
 They edited their help article, "[How can I stay safe online when I travel?](https://hwhelp.hostelworldgroup.com/hc/en-us/articles/7506930088348-How-can-I-stay-safe-online-when-I-travel)", which now warns about WhatsApp messages, and about people posing as "the hostel". It doesn't mention why they'd suddenly need to add that, of course.
 
 | <img src="/files/hw-help-page-diff.jpg" alt="Side-by-side comparison of Hostelworld's 'How can I stay safe online when I travel?' help article: the current version warns about 'emails or WhatsApps' from people posing as Hostelworld or the hostel, while the October 2025 version only mentions emails" width="800"> |
 |:--:|
-| *The help article in October 2025 (right) and today (left).* |
+| *The help article in October 2025 (right) and now (left).* |
 
-Then, the CEO quit. lol. lmao, even. Gary Morrison, after eight years, [stepped down with immediate effect](https://www.irishtimes.com/business/2026/12/15/hostelworld-ceo-steps-down-with-immediate-effect-after-eight-years/) this morning: "I believe that now is the right time for me to step aside". Is it related? No idea. The Irish Times talks about the falling share price and an earnings warning from October, and doesn't mention a breach at all. But of all the days to pick!
+Then, the CEO quit. lol. lmao, even. Gary Morrison, after eight years, [stepped down with immediate effect](https://www.irishtimes.com/business/2026/12/15/hostelworld-ceo-steps-down-with-immediate-effect-after-eight-years/) yesterday morning: "I believe that now is the right time for me to step aside". Is it related? No idea. The Irish Times talks about the falling share price and an earnings warning from October, and doesn't mention a breach at all. But of all the days to pick!
 
-And to top it all off, the security engineer un-added me on LinkedIn a few hours ago. WTF!? I was trying to help!
+And to top it all off, the security engineer un-added me on LinkedIn yesterday evening. WTF!? I was trying to help!
 
 ---
 
