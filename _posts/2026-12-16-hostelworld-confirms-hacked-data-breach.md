@@ -7,9 +7,11 @@ description: "Hostelworld has told its properties that somebody exploited a weak
 
 I was right: Hostelworld was hacked.
 
-Yesterday, [I wrote about](https://joshua.hu/hostelworld-data-breach-hacked-whatsapp-scam) the WhatsApp scam messages that Hostelworld guests all over the world have been getting since Saturday, with their real name, the real hostel they booked, and the exact dates of their stay. My guess was that the data came from Hostelworld itself, and not from hundreds of completely unrelated hostels which all happened to get hacked at the same time. Hostelworld, on the other hand, kept implying that it was the hostels.
+Yesterday morning, at 11:17 AM, Hostelworld told me that their investigation "has not identified Hostelworld's systems as the source". Now I'm reading an email that they've sent to their properties, which says that somebody "exploited a Hostelworld IT security weakness". Lol.
 
-Well, they've now sent an email to their properties:
+For context: yesterday, [I wrote about](https://joshua.hu/hostelworld-data-breach-hacked-whatsapp-scam) the WhatsApp scam messages that Hostelworld guests all over the world have been getting since Saturday, with their real name, the real hostel they booked, and the exact dates of their stay. My guess was that the data came from Hostelworld itself, and not from hundreds of completely unrelated hostels which all happened to get hacked at the same time. Hostelworld, on the other hand, kept implying that it was the hostels.
+
+Anyway, here's the email:
 
 ```
 Dear Partner,
@@ -145,7 +147,7 @@ So, what we still don't know:
 
 I also (probably) got something wrong: in the first post, I guessed that some customer-support account had been compromised or bribed, because that's how these things usually go. "Exploited a Hostelworld IT security weakness" sounds more like a plain old vulnerability. But what would I know, I'm just an alleged security expert :-).
 
-If you're a guest, nothing changes: ignore the messages, and if you did put your card details in, call your bank and get the card cancelled.
+If you're a guest: ignore the messages, and if you did put your card details in, call your bank and get the card cancelled. Your name, email address and phone number are out there now, so expect more of these, and not just on WhatsApp.
 
 If you're a hostel, well.. I don't know. Get ready for guests to show up in the future saying "I already paid?!", and have to explain to them that Hostelworld leaked their information, and they got scammed.
 
