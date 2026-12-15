@@ -7,28 +7,31 @@ description: "Hostelworld has told its properties that somebody exploited a weak
 
 I was right: Hostelworld was hacked.
 
-Yesterday, [I wrote about](https://joshua.hu/hostelworld-data-breach-hacked-whatsapp-scam) the WhatsApp scam messages that Hostelworld guests all over the world have been getting since Saturday, with their real name, the real hostel they booked, and the exact dates of their stay. My guess was that the data came from Hostelworld itself, and not from hundreds of completely unrelated hostels which all happened to get hacked at the same time. Hostelworld, on the other hand, kept implying that it was the hostels.
+Yesterday morning, at 11:17 AM, Hostelworld told me that their investigation "has not identified Hostelworld's systems as the source". Now I'm reading an email that they've sent to their properties, which says that somebody "exploited a Hostelworld IT security weakness". Lol.
 
-Well, they've now sent an email to their properties:
+For context: yesterday, [I wrote about](https://joshua.hu/hostelworld-data-breach-hacked-whatsapp-scam) the WhatsApp scam messages that Hostelworld guests all over the world have been getting since Saturday, with their real name, the real hostel they booked, and the exact dates of their stay. My guess was that the data came from Hostelworld itself, and not from hundreds of completely unrelated hostels which all happened to get hacked at the same time. Hostelworld, on the other hand, kept implying that it was the hostels.
+
+Anyway, here's the email:
 
 ```
 Dear Partner,
 
-We are writing to make you aware of a recent data security incident that impacted
-guest bookings at your property.
+We are writing to make you aware of a recent data security incident that
+impacted guest bookings at your property.
 
 What happened?
-On Thursday 10th December an unauthorised third party exploited a Hostelworld IT
-security weakness connected to guest bookings.
-Following technical assessment of our logs by our IT security team, once the issue
-was identified the security weakness was resolved within hours.
+On Thursday 10th December an unauthorised third party exploited a
+Hostelworld IT security weakness connected to guest bookings.
+Following technical assessment of our logs by our IT security team, once the
+issue was identified the security weakness was resolved within hours.
 
 What information was affected?
 For affected guests, the information accessed was limited to:
 Their name, email address and phone number.
 The date of their booking and the property booked.
-Importantly, no passwords, profile photographs, activity data or additional profile
-information were compromised. To be clear, no payment or banking details were involved.
+Importantly, no passwords, profile photographs, activity data or additional
+profile information were compromised. To be clear, no payment or banking
+details were involved.
 ```
 
 "A *Hostelworld* IT security weakness". Not some hostel's front desk, not a channel manager, and not a receptionist who opened the wrong attachment. Hostelworld. Surprise!
@@ -37,8 +40,9 @@ It goes on:
 
 ```
 What does this mean for your hostel?
-The principal risk arising from this incident is that guests may receive unsolicited or
-fraudulent emails or text messages purporting to be from Hostelworld or from your hostel.
+The principal risk arising from this incident is that guests may receive
+unsolicited or fraudulent emails or text messages purporting to be from
+Hostelworld or from your hostel.
 Guests may contact you about this.
 ```
 
@@ -48,30 +52,35 @@ And the rest of it:
 
 ```
 As a precaution, we would ask you to remind your team that:
-Hostelworld and property partners never request urgent payment details via WhatsApp or
-email messages.
-If a guest tells you they have received a suspicious message, please advise them not to
-click on any links, open attachments or provide personal information, and to contact the
-Hostelworld Help Centre.
-If a guest has clicked an unsolicited link, please advise them to check their bank and
-card statements for anything they don't recognise, and to tell their bank straight away.
-Please be cautious of any message claiming to be from Hostelworld that asks you to verify
-your account or change bank details. Do not click on links or reply. Contact your account
-manager to verify.
+Hostelworld and property partners never request urgent payment details via
+WhatsApp or email messages.
+If a guest tells you they have received a suspicious message, please advise
+them not to click on any links, open attachments or provide personal
+information, and to contact the Hostelworld Help Centre.
+If a guest has clicked an unsolicited link, please advise them to check
+their bank and card statements for anything they don't recognise, and to
+tell their bank straight away.
+Please be cautious of any message claiming to be from Hostelworld that asks
+you to verify your account or change bank details. Do not click on links or
+reply. Contact your account manager to verify.
 
 What action has been taken?
-In compliance with our statutory obligation, we have notified impacted guests directly.
-We have also advised the Irish Data Protection Authority of the incident and provided
-detail of the security measures implemented to mitigate future risk.
+In compliance with our statutory obligation, we have notified impacted
+guests directly.
+We have also advised the Irish Data Protection Authority of the incident and
+provided detail of the security measures implemented to mitigate future
+risk.
 
-Hostelworld has implemented additional security measures, enhanced monitoring and further
-safeguards to help prevent similar incidents happening again.
+Hostelworld has implemented additional security measures, enhanced
+monitoring and further safeguards to help prevent similar incidents
+happening again.
 
-We take the protection of personal information seriously and sincerely regret that this
-incident has occurred. Should you have any questions or concerns, please contact your
-account manager.
+We take the protection of personal information seriously and sincerely
+regret that this incident has occurred. Should you have any questions or
+concerns, please contact your account manager.
 
-Thank you for your understanding and we regret any inconvenience this has caused.
+Thank you for your understanding and we regret any inconvenience this has
+caused.
 ```
 
 Yes, do tell your guests to contact Hostelworld's support. We'll get to what they've been saying in a moment.
@@ -98,7 +107,7 @@ So either Hostelworld already knew, and didn't tell the people whose job it is t
 
 ---
 
-This is the bit that really annoys me, though. This is from Hostelworld's customer service, *this morning*, at 11:17 AM:
+This is the bit that really annoys me, though. This is from Hostelworld's customer service, *yesterday morning* (Tuesday the 15th), at 11:17 AM:
 
 | <img src="/files/hw-customer-service-email.png" alt="Email from Hostelworld Customer Service, dated December 15, 2026, 10:17 GMT, saying booking information can potentially be obtained from an accommodation's own systems or third-party channel managers, and that 'our investigation has not identified Hostelworld's systems as the source' (agent's name redacted)" width="800"> |
 |:--:|
@@ -108,23 +117,25 @@ This is the bit that really annoys me, though. This is from Hostelworld's custom
 >
 > We cannot therefore confirm how the sender obtained the information they used, but our investigation has not identified Hostelworld's systems as the source.
 
-That's five days after they got hacked, and more than two days after I'd sent their security team everything on a silver platter. And they're *still* telling people that it could be the hostels: small businesses, who did nothing wrong here, and who are the ones that have to deal with the angry guests. Guests blame the hostels, while the hostels frantically look for a leak from their side -- literally chasing wild geese, because they're being blamed not only by guests, but also by Hostelworld.
+That's five days after they got hacked, and more than a day after I'd sent their security team everything on a silver platter. And they were *still* telling people that it could be the hostels: small businesses, who did nothing wrong here, and who are the ones that have to deal with the angry guests. Guests blame the hostels, while the hostels frantically look for a leak from their side -- literally chasing wild geese, because they're being blamed not only by guests, but also by Hostelworld.
 
-So, either the investigation really hadn't found anything by this morning, or it had, and customer service was sending this out anyway. I honestly don't know which one is worse. I don't blame the person who replied to me, who was presumably just told what to say; I'd love to know who told them to say it, though.
+And it wasn't just me. Properties which had emailed Hostelworld about this got the same thing: they'd investigated, they'd found nothing, and they implied that it was the property's own fault. Some of those replies even came from the "Data Protection Officer". Sounds serious, right? Nope: it was the same person who answers the normal customer service emails. `dataprotectionofficer@hostelworld.com`, which is the address that Hostelworld's own [data protection notice](https://www.hostelworld.com/legal/security-privacy/) tells you to contact, just opens a Zendesk ticket, which then gets answered by .. normal customer service.
+
+So, either the investigation really hadn't found anything by yesterday morning, or it had, and customer service was sending this out anyway. I honestly don't know which one is worse. I don't blame the person who replied to me, who was presumably just told what to say; I'd love to know who told them to say it, though.
 
 ---
 
-And then there's the rest of today, because apparently all of that wasn't enough.
+And then there's the rest of yesterday, because apparently all of that wasn't enough.
 
 They edited their help article, "[How can I stay safe online when I travel?](https://hwhelp.hostelworldgroup.com/hc/en-us/articles/7506930088348-How-can-I-stay-safe-online-when-I-travel)", which now warns about WhatsApp messages, and about people posing as "the hostel". It doesn't mention why they'd suddenly need to add that, of course.
 
 | <img src="/files/hw-help-page-diff.jpg" alt="Side-by-side comparison of Hostelworld's 'How can I stay safe online when I travel?' help article: the current version warns about 'emails or WhatsApps' from people posing as Hostelworld or the hostel, while the October 2025 version only mentions emails" width="800"> |
 |:--:|
-| *The help article in October 2025 (right) and today (left).* |
+| *The help article in October 2025 (right) and now (left).* |
 
-Then, the CEO quit. lol. lmao, even. Gary Morrison, after eight years, [stepped down with immediate effect](https://www.irishtimes.com/business/2026/12/15/hostelworld-ceo-steps-down-with-immediate-effect-after-eight-years/) this morning: "I believe that now is the right time for me to step aside". Is it related? No idea. The Irish Times talks about the falling share price and an earnings warning from October, and doesn't mention a breach at all. But of all the days to pick
+Then, the CEO quit. lol. lmao, even. Gary Morrison, after eight years, [stepped down with immediate effect](https://www.irishtimes.com/business/2026/12/15/hostelworld-ceo-steps-down-with-immediate-effect-after-eight-years/) yesterday morning: "I believe that now is the right time for me to step aside". Is it related? No idea. The Irish Times talks about the falling share price and an earnings warning from October, and doesn't mention a breach at all. But of all the days to pick!
 
-And to top it all off, the security engineer un-added me on LinkedIn a few hours ago. WTF!? I was trying to help!
+And to top it all off, the security engineer un-added me on LinkedIn yesterday evening. WTF!? I was trying to help!
 
 ---
 
@@ -136,7 +147,7 @@ So, what we still don't know:
 
 I also (probably) got something wrong: in the first post, I guessed that some customer-support account had been compromised or bribed, because that's how these things usually go. "Exploited a Hostelworld IT security weakness" sounds more like a plain old vulnerability. But what would I know, I'm just an alleged security expert :-).
 
-If you're a guest, nothing changes: ignore the messages, and if you did put your card details in, call your bank and get the card cancelled.
+If you're a guest: ignore the messages, and if you did put your card details in, call your bank and get the card cancelled. Your name, email address and phone number are out there now, so expect more of these, and not just on WhatsApp.
 
 If you're a hostel, well.. I don't know. Get ready for guests to show up in the future saying "I already paid?!", and have to explain to them that Hostelworld leaked their information, and they got scammed.
 

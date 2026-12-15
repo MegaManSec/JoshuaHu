@@ -5,6 +5,8 @@ tags: [security, hostelworld]
 description: "Hostelworld guests all over the world are getting WhatsApp messages with their real booking details. Too many, too far apart, all at once, for this to be a hundred separate hostels getting hacked."
 ---
 
+**Update (December the 16th):** indeed, Hostelworld really did get hacked. They've now confirmed it in an email to their properties: [Yep, Hostelworld was hacked (and no, it wasn't the hostels)](https://joshua.hu/hostelworld-confirms-hacked-data-breach).
+
 If you've booked accommodation through Hostelworld recently and have started to get WhatsApp messages about it, asking you to pay some fee or risk your reservation being cancelled, you're not alone. Since December the 12th, people have been getting these messages with their real name, the real hostel they booked, and the exact dates of their stay, asking them to "confirm" their booking by entering their card details on some website. Obviously, this is a scam.
 
 | <img src="/files/hw-whatsapp-message.jpg" alt="The scam WhatsApp message: 'One more step: we need to confirm your booking', listing the property, arrival and departure dates and booking reference, with a link to reservation.hostelwords-updatsinfo.com (redacted)" width="600"> |
