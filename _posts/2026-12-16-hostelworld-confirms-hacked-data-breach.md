@@ -36,6 +36,8 @@ details were involved.
 
 "A *Hostelworld* IT security weakness". Not some hostel's front desk, not a channel manager, and not a receptionist who opened the wrong attachment. Hostelworld. Surprise!
 
+The data matches, too: name, email address and phone number are exactly what the scammers' fake payment page came pre-filled with, and the property is right there in their WhatsApp messages. Those messages also have the exact arrival *and* departure dates, though, which Hostelworld's email boils down to "the date of their booking".
+
 It goes on:
 
 ```
@@ -84,6 +86,22 @@ caused.
 ```
 
 Yes, do tell your guests to contact Hostelworld's support. We'll get to what they've been saying in a moment.
+
+Guests have now started getting an email, too. It's pretty much the same thing:
+
+```
+We are writing to make you aware of a recent data security incident that
+impacted your booking.
+
+What happened
+On Thursday 10th December an unauthorised third party exploited a
+Hostelworld IT security weakness connected to your booking.
+
+Following technical assessment of our logs by our IT security team, once the
+issue was identified the security weakness was resolved within hours.
+```
+
+Same "within hours", and still not a word about *when*.
 
 ---
 
@@ -136,6 +154,21 @@ They edited their help article, "[How can I stay safe online when I travel?](htt
 Then, the CEO quit. lol. lmao, even. Gary Morrison, after eight years, [stepped down with immediate effect](https://www.irishtimes.com/business/2026/12/15/hostelworld-ceo-steps-down-with-immediate-effect-after-eight-years/) yesterday morning: "I believe that now is the right time for me to step aside". Is it related? No idea. The Irish Times talks about the falling share price and an earnings warning from October, and doesn't mention a breach at all. But of all the days to pick!
 
 And to top it all off, the security engineer un-added me on LinkedIn yesterday evening. WTF!? I was trying to help!
+
+---
+
+So, all of that in order (times are CET):
+
+- **Thursday, December the 10th:** somebody exploits the "weakness", according to Hostelworld.
+- **Saturday the 12th:** guests start getting the WhatsApp messages, and the first Hostelworld-lookalike domains get registered.
+- **Sunday the 13th, 9:28 PM:** I message one of Hostelworld's security engineers on LinkedIn, who asks for "a bit of context".
+- **Sunday the 13th, 11:10 PM:** "I'll start an investigation on our side".
+- **Monday the 14th, 1:48 AM:** I email everything I have to their security team. Nothing.
+- **Tuesday the 15th, 1:24 AM:** I publish [the first post](https://joshua.hu/hostelworld-data-breach-hacked-whatsapp-scam).
+- **Tuesday the 15th, morning:** the CEO steps down, with immediate effect.
+- **Tuesday the 15th, 11:17 AM:** customer service tells me that their investigation "has not identified Hostelworld's systems as the source".
+- **Tuesday the 15th, evening:** the security engineer un-adds me on LinkedIn, and I get to read the email which says that it was Hostelworld after all.
+- **By Wednesday the 16th:** guests have started getting emails from Hostelworld about it, too.
 
 ---
 
