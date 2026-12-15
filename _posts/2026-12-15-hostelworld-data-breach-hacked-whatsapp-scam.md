@@ -70,12 +70,12 @@ When I reported the domains, Cloudflare named the upstream host as AS214351 (`ab
 
 ---
 
-Update: On December the 15th, Hostelworld edited its help article "[How can I stay safe online when I travel?](https://hwhelp.hostelworldgroup.com/hc/en-us/articles/7506930088348-How-can-I-stay-safe-online-when-I-travel)". Its first tip used to be "Be wary of unsolicited emails from people posing as Hostelworld"; now it's "unsolicited emails or WhatsApps from people posing as Hostelworld, or the hostel", and two more of its tips now mention WhatsApp too. The page's other language versions were last edited in 2024, and still only talk about email.
+Update (December the 15th): So far, Hostelworld has denied any breach, and keeps implying that the data leaked from individual properties -- hundreds of them, all at the same time. Yeah, right.
 
-The same section of the help centre also has "[What should I do if a hostel contacts me on WhatsApp?](https://hwhelp.hostelworldgroup.com/hc/en-us/articles/24179336320028-What-should-I-do-if-a-hostel-contacts-me-on-WhatsApp)", which says "Hostelworld does not use WhatsApp to communicate about reservations". That page isn't new: going by the help centre's own timestamps, it was published on December the 11th, 2025, almost exactly a year before these messages started.
+They did, however, edit their help article "[How can I stay safe online when I travel?](https://hwhelp.hostelworldgroup.com/hc/en-us/articles/7506930088348-How-can-I-stay-safe-online-when-I-travel)" today. It used to warn about "unsolicited emails from people posing as Hostelworld"; now it's "unsolicited emails or WhatsApps from people posing as Hostelworld, or the hostel". Their separate page "[What should I do if a hostel contacts me on WhatsApp?](https://hwhelp.hostelworldgroup.com/hc/en-us/articles/24179336320028-What-should-I-do-if-a-hostel-contacts-me-on-WhatsApp)" dates from December the 11th, 2025, almost exactly a year before these messages started.
 
 | <img src="/files/hw-help-page-diff.jpg" alt="Side-by-side comparison of Hostelworld's 'How can I stay safe online when I travel?' help article: the current version warns about 'emails or WhatsApps' from people posing as Hostelworld or the hostel, while the October 2025 version only mentions emails" width="800"> |
 |:--:|
-| *The help article as of October 2025 (right), and after the December 15th edit (left).* |
+| *The help article in October 2025 (right) and today (left).* |
 
-Also on December the 15th, Hostelworld's CEO of eight years, Gary Morrison, [stepped down with immediate effect](https://www.irishtimes.com/business/2026/12/15/hostelworld-ceo-steps-down-with-immediate-effect-after-eight-years/). What excellent timing! The announcement gives no reason and doesn't mention any of this; the Irish Times article mentions the share price falling more than 30% this year, and an October profit warning.
+Also today, Hostelworld's CEO of eight years, Gary Morrison, [stepped down with immediate effect](https://www.irishtimes.com/business/2026/12/15/hostelworld-ceo-steps-down-with-immediate-effect-after-eight-years/). What excellent timing! The announcement gives no reason, and doesn't mention any of this.
