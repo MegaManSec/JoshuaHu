@@ -108,9 +108,9 @@ info-hostelsworld[.]com
 
 The last seven show scanners a "please disable your VPN" page instead of the kit.
 
-Each victim gets their own link at `/<10-digit-token>/`; the tokens are random, so you can't find other victims' pages by enumerating them. The page is a kit branded "Reservation Manager", with a fake "Powered by Stripe" card form and a fake "support" chat that walks you through approving a "verification" in your banking app -- in other words, real-time OTP / 3-D Secure interception. The card details and the OTP get POSTed straight to `/api/request/log/` and `/api/request/notify/` on the same host; there's no real payment processor anywhere in the flow.
+Each victim gets their own link at `/<10-digit-token>/`; the tokens are random, so you can't find other victims' pages by enumerating them. The page is a kit branded "Reservation Manager", with a fake "Powered by Stripe" card form and a fake "support" chat that walks you through approving a "verification" in your banking app -- in other words, real-time OTP / 3-D Secure interception. The name, email, phone number and card details get POSTed to `/api/request/log/` on the same host, `/api/request/notify/` tells the operator which screen you're on, and the "support" chat (which also takes image uploads) goes to `/api/request/page/`, which the page polls every three seconds for the operator's replies; there's no real payment processor anywhere in the flow. The kit isn't new, either: the same "Reservation Manager" page has been running on about 95 other domains since at least October the 11th, against guests of hotels and holiday rentals all over the world.
 
-The same `reservation.` setup also runs on generic-looking domains, registered from late November onwards and also flagged by Cloudflare as phishing. Those were used against guests of other hotels and hostels as well, so not all of them are necessarily about Hostelworld bookings:
+The same kit also runs on generic-looking domains, registered from late November onwards and also flagged by Cloudflare as phishing. Those were used against guests of other hotels and hostels as well, so not all of them are necessarily about Hostelworld bookings:
 
 ```
 guest-home-tw[.]com
@@ -132,6 +132,8 @@ finalcheksin[.]com
 stays-preconfirms[.]com
 verify-guestsdetails[.]com
 travelexplore-tw[.]com
+guestwestays[.]com
+verifys-paysd[.]com
 ```
 
 When I reported the domains, Cloudflare named the upstream host as AS214351 (`abuse@as214351.com`) -- a network tracked as abuse-tolerant, "bulletproof" hosting, [registered to "DEAVAU / Artur Vovk"](https://bgp.tools/as/214351) (and, until a rename last month, "FEMO IT Solutions" / Defhost). [Silent Push](https://www.silentpush.com/blog/google-impersonation-domains-iofa/) currently has that same ASN running a 100-domain Google-impersonation cluster, and [PhishEye](https://phisheye.com/blog/stayhook-hotel-booking-phishing-cluster) ties it to a wider "hotel-booking" phishing cluster they call "StayHook": fake Booking.com checkout pages, pre-filled with real reservation data, delivered over WhatsApp (as Sekoia also reported). So, different kit, same infrastructure, same playbook-ish.
