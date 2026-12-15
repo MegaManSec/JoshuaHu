@@ -69,6 +69,7 @@ Running FreeBSD on Apple hardware, locking down the network layer with encrypted
 * [Updating FreeBSD's datetime without DNS](https://joshua.hu/updating-freebsd-time-with-no-dns)
 * [Setting the DHCP DNS server on a Funbox (SoftAtHome) router](https://joshua.hu/setting-dhcp-dns-server-funbox-softathome-router)
 * [Magic Switch: share a Magic Keyboard & Trackpad between two Macs (free)](https://joshua.hu/magic-switch-easily-switch-magic-keyboard-trackpad-mouse-between-mac-macbook-macos)
+* [Before macOS 26.4, the keychain leaked memory every time it read an ACL](https://joshua.hu/macos-keychain-getacl-memory-leak-securityd)
 * [Mounting and reading an ext4 drive on MacOS](https://joshua.hu/mounting-ext4-on-macos)
 * [Swapping/Remapping the silcrow (S) key for a tilde on international Macbooks](https://joshua.hu/remapping-keys-macbook-incorrect-tilde-section-double-s-silcrow-characters-keyboard)
 * [Exclusive i3 keysyms for specific programs. or: Binding Escape on imagemagick's import](https://joshua.hu/program-specific-i3-keysym-keybinds-screenshot-imagemagick-import-escape)
