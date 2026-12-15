@@ -123,6 +123,7 @@ The long ones: a 55-vulnerability Squid audit, supply-chain backdoors, libwebp f
 * [NXDOMAIN'd: Catching unregistered domains for fun and profit](https://joshua.hu/nxdomaind-catch-unregistered-expired-domains-browser-supply-chain-attacks)
 * [Someone is typosquatting GnuTLS' domain (and others)](https://joshua.hu/typosquatted-domains-catching-security-report-emails)
 * [It sure does seem like Hostelworld has been hacked](https://joshua.hu/hostelworld-data-breach-hacked-whatsapp-scam)
+* [Yep, Hostelworld was hacked (and no, it wasn't the hostels)](https://joshua.hu/hostelworld-confirms-hacked-data-breach)
 * [Network Security: Absurdity of Shared NICs with BMCs and Management Networks](https://joshua.hu/bmc-ipmi-idrac-backdoors-servers-shared-nic-management-network-takeover)
 * [Bypassing Zscaler, Kandji MDM, and Apple Business Manager for Fun and Lulz](https://joshua.hu/bypassing-kandji-mdm-apple-business-abmmacos-2025)
 * [No new iPhone? No secure iOS: Looking at an unfixed iOS vulnerability](https://joshua.hu/apple-ios-patched-unpatched-vulnerabilities)
