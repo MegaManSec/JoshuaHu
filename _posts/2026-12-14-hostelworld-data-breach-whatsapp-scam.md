@@ -9,7 +9,7 @@ If you've booked accommodation through Hostelworld recently and have started to 
 
 | <img src="/files/hw-whatsapp-message.jpg" alt="The scam WhatsApp message: 'One more step: we need to confirm your booking', listing the property, arrival and departure dates and booking reference, with a link to reservation.hostelwords-updatsinfo.com (redacted)" width="600"> |
 |:--:|
-| *The WhatsApp message itself (screenshot via [LaPresse](https://www.lapresse.it/cronaca/2026/12/14/conferma-la-prenotazione-entro-24-ore-su-whatsapp-il-phishing-che-prende-di-mira-i-viaggiatori/)).* |
+| *The WhatsApp message itself.* |
 
 | <img src="/files/hw-phish-card.png" alt="The fake Hostelworld 'Reservation Manager' card-payment page the scam links to, styled like a Stripe checkout, on the lookalike domain hostelworld-webdetails.com" width="600"> |
 |:--:|
