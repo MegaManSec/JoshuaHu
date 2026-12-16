@@ -66,76 +66,75 @@ For the technical people:
 
 The WhatsApp messages people have reported came from business accounts named "VIVA 1A IPS" (also reported as "VICA A1 IPS"), "Oftalmodiagnose", "Bliss Medical Center", "B Life" and "Cooperativa Guadalupana", on Brazilian (+55), Colombian (+57), Mexican and Guatemalan numbers. VIVA 1A IPS and Cooperativa Guadalupana are the names of a real Colombian healthcare provider and a real Guatemalan credit cooperative, so those accounts are probably hijacked, or just borrowing the names.
 
-The Hostelworld-lookalike domains are all `.com`, all registered through Key-Systems between December the 12th and 15th (often several in the same second), and all but one are behind Cloudflare; the links usually point to a `reservation.` subdomain. These are the ones I've found so far:
+The Hostelworld-lookalike domains are all `.com`, all registered through Key-Systems between December the 12th and 15th (often several in the same second), and all but one are behind Cloudflare; the links usually point to a `reservation.` subdomain. These are the ones I've found so far, with the time each was registered (in UTC):
 
 ```
-hosteworld-secureds[.]com
-hostlworld-guestdetails[.]com
-updates-hostelwords[.]com
-hostelsworksecured[.]com
-hostelsword-secured[.]com
-renet-hostersworld[.]com
-hostelworlds-staysinfo[.]com
-secureds-hostelsword[.]com
-hostelword-websites[.]com
-hostewords-openbooked[.]com
-hostelworld-sitesguest[.]com
-hostelworld-pagesd[.]com
-hostelworlds-info[.]com
-hostelworld-webdetails[.]com
-hostelsword-infos[.]com
-hostelword-guestaprus[.]com
-hostelword-confirms[.]com
-hostelwords-updatsinfo[.]com
-hostelworlds-reservations[.]com
-hostelsworlds-preconfirms[.]com
-guest-hostelworld[.]com
-hostelsworld-protect[.]com
-secureds-hosteworlds[.]com
-updates-hostelworlde[.]com
-hostelsworlds-paymetsn[.]com
-hostelworld-preapruvs[.]com
-hostelworld-protectos[.]com
-updats-hostelworlds[.]com
-hostelworld-informations[.]com
-
-hostelworld-infopage[.]com
-hosteldworldprotectos[.]com
-hosteldworld-infoguest[.]com
-hosteldworlds-protects[.]com
-hostelworldl-confirms[.]com
-hostelswolrds-reservsd[.]com
-info-hostelsworld[.]com
+2026-12-12 10:33:21  hosteworld-secureds[.]com
+2026-12-12 10:33:21  hostlworld-guestdetails[.]com
+2026-12-12 13:43:43  updates-hostelwords[.]com
+2026-12-12 13:43:43  hostelsworksecured[.]com
+2026-12-12 13:43:44  hostelsword-secured[.]com
+2026-12-12 13:43:44  renet-hostersworld[.]com
+2026-12-12 13:44:20  hostelworlds-staysinfo[.]com
+2026-12-13 07:57:01  secureds-hostelsword[.]com
+2026-12-13 07:57:02  hostelword-websites[.]com
+2026-12-13 07:57:02  hostewords-openbooked[.]com
+2026-12-13 09:10:15  hostelworld-sitesguest[.]com
+2026-12-13 09:10:20  hostelworld-pagesd[.]com
+2026-12-13 09:10:21  hostelworlds-info[.]com
+2026-12-13 09:23:05  hostelworld-webdetails[.]com
+2026-12-13 09:23:05  hostelsword-infos[.]com
+2026-12-13 12:41:11  hostelword-guestaprus[.]com
+2026-12-13 12:41:12  hostelword-confirms[.]com
+2026-12-13 12:41:12  hostelwords-updatsinfo[.]com
+2026-12-13 13:04:25  hostelworld-infopage[.]com *
+2026-12-13 13:04:25  hosteldworldprotectos[.]com *
+2026-12-13 13:04:26  hosteldworld-infoguest[.]com *
+2026-12-13 13:04:26  hosteldworlds-protects[.]com *
+2026-12-14 09:30:29  hostelworlds-reservations[.]com
+2026-12-14 09:30:29  hostelworldl-confirms[.]com *
+2026-12-14 10:12:07  hostelsworlds-preconfirms[.]com
+2026-12-14 10:12:07  guest-hostelworld[.]com
+2026-12-14 10:12:08  hostelsworld-protect[.]com
+2026-12-14 13:55:51  hostelswolrds-reservsd[.]com *
+2026-12-14 13:55:52  info-hostelsworld[.]com *
+2026-12-14 13:56:29  secureds-hosteworlds[.]com
+2026-12-14 19:22:23  updates-hostelworlde[.]com
+2026-12-15 09:28:30  hostelsworlds-paymetsn[.]com
+2026-12-15 09:28:31  hostelworld-preapruvs[.]com
+2026-12-15 09:28:31  hostelworld-protectos[.]com
+2026-12-15 12:55:34  updats-hostelworlds[.]com
+2026-12-15 12:56:08  hostelworld-informations[.]com
 ```
 
-The last seven show scanners a "please disable your VPN" page instead of the kit.
+The seven marked with a `*` show scanners a "please disable your VPN" page instead of the kit.
 
 Each victim gets their own link at `/<10-digit-token>/`; the tokens are random, so you can't find other victims' pages by enumerating them. The page is a kit branded "Reservation Manager", with a fake "Powered by Stripe" card form and a fake "support" chat that walks you through approving a "verification" in your banking app -- in other words, real-time OTP / 3-D Secure interception. The name, email, phone number and card details get POSTed to `/api/request/log/` on the same host, `/api/request/notify/` tells the operator which screen you're on, and the "support" chat (which also takes image uploads) goes to `/api/request/page/`, which the page polls every three seconds for the operator's replies; there's no real payment processor anywhere in the flow. The kit isn't new, either: the same "Reservation Manager" page has been running on about 95 other domains since at least October the 11th, against guests of hotels and holiday rentals all over the world.
 
-The same kit also runs on generic-looking domains, registered from late November onwards and also flagged by Cloudflare as phishing. Those were used against guests of other hotels and hostels as well, so not all of them are necessarily about Hostelworld bookings:
+The same kit also runs on generic-looking domains, registered from late November onwards and also flagged by Cloudflare as phishing. Those were used against guests of other hotels and hostels as well, so not all of them are necessarily about Hostelworld bookings (times are in UTC again):
 
 ```
-guest-home-tw[.]com
-upinfo-guest-arrival[.]com
-infosec-arrival-stay[.]com
-guest-dash[.]com
-prearrival-guest-app[.]com
-guest-arrival-access[.]com
-verifusrooms[.]com
-confirmspaysoners[.]com
-updguest-visions[.]com
-preconfirm-stays[.]com
-rooms-confirmsid[.]com
-repayusconfrimars[.]com
-staysguestapruvs[.]com
-portal-guest-arrival[.]com
-sites-updatesguest[.]com
-finalcheksin[.]com
-stays-preconfirms[.]com
-verify-guestsdetails[.]com
-travelexplore-tw[.]com
-guestwestays[.]com
-verifys-paysd[.]com
+2026-11-23 13:07:39  guest-home-tw[.]com
+2026-12-01 10:54:47  upinfo-guest-arrival[.]com
+2026-12-03 14:47:47  infosec-arrival-stay[.]com
+2026-12-04 08:12:18  guest-dash[.]com
+2026-12-07 19:08:59  prearrival-guest-app[.]com
+2026-12-08 13:22:44  guest-arrival-access[.]com
+2026-12-09 15:12:38  verifusrooms[.]com
+2026-12-09 19:02:16  confirmspaysoners[.]com
+2026-12-09 19:02:16  updguest-visions[.]com
+2026-12-10 11:37:53  preconfirm-stays[.]com
+2026-12-10 11:37:53  rooms-confirmsid[.]com
+2026-12-10 11:38:00  repayusconfrimars[.]com
+2026-12-10 11:39:05  staysguestapruvs[.]com
+2026-12-10 15:05:49  portal-guest-arrival[.]com
+2026-12-10 19:25:40  sites-updatesguest[.]com
+2026-12-10 19:25:41  finalcheksin[.]com
+2026-12-10 19:25:41  stays-preconfirms[.]com
+2026-12-11 18:29:57  guestwestays[.]com
+2026-12-12 08:47:13  verify-guestsdetails[.]com
+2026-12-12 09:01:23  verifys-paysd[.]com
+2026-12-13 07:03:22  travelexplore-tw[.]com
 ```
 
 When I reported the domains, Cloudflare named the upstream host as AS214351 (`abuse@as214351.com`) -- a network tracked as abuse-tolerant, "bulletproof" hosting, [registered to "DEAVAU / Artur Vovk"](https://bgp.tools/as/214351) (and, until a rename last month, "FEMO IT Solutions" / Defhost). [Silent Push](https://www.silentpush.com/blog/google-impersonation-domains-iofa/) currently has that same ASN running a 100-domain Google-impersonation cluster, and [PhishEye](https://phisheye.com/blog/stayhook-hotel-booking-phishing-cluster) ties it to a wider "hotel-booking" phishing cluster they call "StayHook": fake Booking.com checkout pages, pre-filled with real reservation data, delivered over WhatsApp (as Sekoia also reported). So, different kit, same infrastructure, same playbook-ish.
