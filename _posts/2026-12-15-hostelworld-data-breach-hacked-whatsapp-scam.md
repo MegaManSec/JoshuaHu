@@ -84,6 +84,7 @@ The Hostelworld-lookalike domains are all `.com`, all registered through Key-Sys
 2026-12-13 09:10:21  hostelworlds-info[.]com
 2026-12-13 09:23:05  hostelworld-webdetails[.]com
 2026-12-13 09:23:05  hostelsword-infos[.]com
+2026-12-13 09:23:56  hostelwords-detailsguest[.]com
 2026-12-13 12:41:11  hostelword-guestaprus[.]com
 2026-12-13 12:41:12  hostelword-confirms[.]com
 2026-12-13 12:41:12  hostelwords-updatsinfo[.]com
@@ -93,6 +94,7 @@ The Hostelworld-lookalike domains are all `.com`, all registered through Key-Sys
 2026-12-13 13:04:26  hosteldworlds-protects[.]com *
 2026-12-14 09:30:29  hostelworlds-reservations[.]com
 2026-12-14 09:30:29  hostelworldl-confirms[.]com *
+2026-12-14 09:30:29  hostelsworld-reservs[.]com
 2026-12-14 10:12:07  hostelsworlds-preconfirms[.]com
 2026-12-14 10:12:07  guest-hostelworld[.]com
 2026-12-14 10:12:08  hostelsworld-protect[.]com
@@ -121,6 +123,7 @@ The same kit also runs on generic-looking domains, registered from late November
 2026-12-07 19:08:59  prearrival-guest-app[.]com
 2026-12-08 13:22:44  guest-arrival-access[.]com
 2026-12-09 15:12:38  verifusrooms[.]com
+2026-12-09 19:02:15  info-apruvsconirm[.]com
 2026-12-09 19:02:16  confirmspaysoners[.]com
 2026-12-09 19:02:16  updguest-visions[.]com
 2026-12-10 11:37:53  preconfirm-stays[.]com
@@ -132,8 +135,12 @@ The same kit also runs on generic-looking domains, registered from late November
 2026-12-10 19:25:41  finalcheksin[.]com
 2026-12-10 19:25:41  stays-preconfirms[.]com
 2026-12-11 18:29:57  guestwestays[.]com
+2026-12-11 18:29:57  web-guestapruvs[.]com
+2026-12-11 18:29:58  securedsguest[.]com
 2026-12-12 08:47:13  verify-guestsdetails[.]com
+2026-12-12 09:01:21  guest-infostart[.]com
 2026-12-12 09:01:23  verifys-paysd[.]com
+2026-12-12 09:01:23  webstaysapruv[.]com
 2026-12-13 07:03:22  travelexplore-tw[.]com
 ```
 
