@@ -146,6 +146,8 @@ Same "within hours", and still not a word about *when*. But now they also "acted
 
 And again, there's only a "possibility" of getting a scam message. There's nothing about the fact that people have already been getting them for days, which is something I'd want to know if I'd just been asked to "confirm" my booking.
 
+"The principal risk" is a funny one, too. Somebody out there has people's names, phone numbers and email addresses, along with where they'll be staying, and on which days. I can think of plenty of other scams to run with that, and a few things worse than scams.
+
 ---
 
 So, reading that, you'd think that their security team caught this on Thursday the 10th and had it fixed within a few hours, right? That's how I read it the first time, too.
