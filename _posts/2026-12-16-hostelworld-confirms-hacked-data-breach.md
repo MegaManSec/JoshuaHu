@@ -87,7 +87,7 @@ caused.
 
 Yes, do tell your guests to contact Hostelworld's support. We'll get to what they've been saying in a moment.
 
-Guests have now started getting an email, too. It's pretty much the same thing:
+Guests have now started getting an email, too, from `noreply@email.hostelworld.com`. It's pretty much the same thing:
 
 ```
 We are writing to make you aware of a recent data security incident that
@@ -96,12 +96,55 @@ impacted your booking.
 What happened
 On Thursday 10th December an unauthorised third party exploited a
 Hostelworld IT security weakness connected to your booking.
-
 Following technical assessment of our logs by our IT security team, once the
 issue was identified the security weakness was resolved within hours.
+
+What information was affected?
+The information accessed was limited to:
+• Your name, email addresses and phone number.
+• The date of your booking and the property booked.
+Importantly, no passwords, profile photographs, activity data or additional
+profile information were compromised. To be clear, no payment or banking
+details were involved.
+
+What does this mean for you?
+The principal risk arising from this incident is the possibility of you
+receiving unsolicited or fraudulent emails or text messages purporting to be
+from Hostelworld or the hostel property you booked.
+As a precaution, we would encourage you to remain vigilant and remind you
+that:
+• Hostelworld and property partners never request urgent payment details via
+  WhatsApp or email messages.
+• If you receive a message that appears suspicious, please do not click on
+  any links, open attachments or provide personal information.
+• If you have clicked an unsolicited link, check your bank and card
+  statements for anything you don’t recognise, and tell your bank straight
+  away if you spot something.
+If you are unsure about the authenticity of a communication, please check
+our guides on staying safe online: What should I do if a hostel contacts me
+on WhatsApp? – Hostelworld Help Centre and How can I stay safe online when I
+travel? – Hostelworld Help Centre.
+
+What action has been taken?
+Hostelworld acted swiftly to identify and resolve the issue and has since
+implemented additional security measures, enhanced monitoring and further
+safeguards to help prevent similar incidents happening again.
+We have advised the Irish Data Protection Authority of the incident and
+provided detail of the security measures implemented to mitigate future
+risk.
+We take the protection of your personal information seriously and sincerely
+regret that this incident has occurred. Should you have any questions or
+concerns regarding your personal data, report anything suspicious to us
+directly here: Submit a request – Hostelworld Help Centre.
+Thank you for your understanding and we regret any inconvenience this has
+caused.
+
+The Hostelworld Team
 ```
 
-Same "within hours", and still not a word about *when*.
+Same "within hours", and still not a word about *when*. But now they also "acted swiftly to identify and resolve the issue". Swiftly? The scam messages started on Saturday, one of their own security engineers had no idea about it on Sunday night, and on Tuesday morning their customer service was still telling me that it wasn't them (more on both of those below).
+
+And again, there's only a "possibility" of getting a scam message. There's nothing about the fact that people have already been getting them for days, which is something I'd want to know if I'd just been asked to "confirm" my booking.
 
 ---
 
