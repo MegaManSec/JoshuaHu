@@ -148,6 +148,7 @@ How authentication breaks in practice: hardware keys and 2FA, session persistenc
 
 Smaller tools and practical notes: bash oddities, decompiler abuse, crawlers, and development-environment setups that actually work.
 
+* [Claude Code in Docker on macOS: SSH, the clipboard, Chrome, and Ctrl+Z](https://joshua.hu/claude-code-docker-macos-ssh-clipboard-chrome-ctrl-z)
 * [Python's ipaddress is_global and is_private](https://joshua.hu/python-ipaddress-is-global-patch-releases)
 * [npm pack \-\-ignore-scripts, .npm-extension](https://joshua.hu/npm-pack-ignore-scripts-npm-extension-arborist)
 * [You can no longer star archived GitHub repositories](https://joshua.hu/github-cannot-star-archived-repository)
