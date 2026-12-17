@@ -92,11 +92,11 @@ The Hostelworld-lookalike domains are all `.com`, all registered through Key-Sys
 2026-12-13 13:04:25  hosteldworldprotectos[.]com *
 2026-12-13 13:04:26  hosteldworld-infoguest[.]com *
 2026-12-13 13:04:26  hosteldworlds-protects[.]com *
-2026-12-13 13:04:52  hostelsworld-preguest[.]com
+2026-12-13 13:04:52  hostelsworld-preguest[.]com *
 2026-12-14 09:30:28  secreds-hostelsworld[.]com
-2026-12-14 09:30:29  hostelworlds-reservations[.]com
+2026-12-14 09:30:29  hostelworlds-reservations[.]com *
 2026-12-14 09:30:29  hostelworldl-confirms[.]com *
-2026-12-14 09:30:29  hostelsworld-reservs[.]com
+2026-12-14 09:30:29  hostelsworld-reservs[.]com *
 2026-12-14 10:12:07  hostelsworlds-preconfirms[.]com
 2026-12-14 10:12:07  guest-hostelworld[.]com
 2026-12-14 10:12:08  hostelsworld-protect[.]com
@@ -105,7 +105,7 @@ The Hostelworld-lookalike domains are all `.com`, all registered through Key-Sys
 2026-12-14 13:55:51  hostelswolrds-reservsd[.]com *
 2026-12-14 13:55:52  info-hostelsworld[.]com *
 2026-12-14 13:56:29  secureds-hosteworlds[.]com
-2026-12-14 13:56:29  hostelworlds-confirmsrs[.]com
+2026-12-14 13:56:29  hostelworlds-confirmsrs[.]com *
 2026-12-14 13:56:33  hostelworlds-states[.]com
 2026-12-14 19:22:23  updates-hostelworlde[.]com
 2026-12-14 19:22:23  hostelsworlds-webstate[.]com
@@ -120,7 +120,7 @@ The Hostelworld-lookalike domains are all `.com`, all registered through Key-Sys
 2026-12-15 12:56:09  upgrads-hostelsworld[.]com
 ```
 
-The seven marked with a `*` show scanners a "please disable your VPN" page instead of the kit.
+The eleven marked with a `*` show scanners a "please disable your VPN" page instead of the kit.
 
 Each victim gets their own link at `/<10-digit-token>/`; the tokens are random, so you can't find other victims' pages by enumerating them. The page is a kit branded "Reservation Manager", with a fake "Powered by Stripe" card form and a fake "support" chat that walks you through approving a "verification" in your banking app -- in other words, real-time OTP / 3-D Secure interception. The name, email, phone number and card details get POSTed to `/api/request/log/` on the same host, `/api/request/notify/` tells the operator which screen you're on, and the "support" chat (which also takes image uploads) goes to `/api/request/page/`, which the page polls every three seconds for the operator's replies; there's no real payment processor anywhere in the flow. The kit isn't new, either: the same "Reservation Manager" page has been running on about 95 other domains since at least October the 11th, against guests of hotels and holiday rentals all over the world.
 
