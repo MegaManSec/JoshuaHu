@@ -269,5 +269,5 @@ By the way, sending `GET /json/version HTTP/1.0` through the relay to Chrome's D
 
 Most of this work had to be done because things break when two machines quietly disagree about which process group a program runs in, when a clipboard copy is "finished", what a socket file on a shared folder actually is, and so on.
 
-Oh, and the reason for all of this: my Mac started blocking Claude with "App Blocked", "The following application has been blocked by your organization. This action has been logged, and IT Team has been notified. Please do not attempt to launch this application again." The Linux version in a container runs fine.
+So, weird messages like "App Blocked" and "The following application has been blocked by your organization. This action has been logged, and IT Team has been notified. Please do not attempt to launch this application again." are no more!
 
