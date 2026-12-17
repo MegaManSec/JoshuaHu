@@ -38,13 +38,19 @@ The image is `node:22-bookworm` (TBD whether to upgrade) with `gh`, the Docker C
 
 The container carries a label with a hash of the image tag and the run arguments. When that changes, `claude` recreates the container, but only when no session is running in it; otherwise it prints `claude-docker: update waits until every session in claude-vm has exited` and carries on. When the last session exits, the container is stopped. Starting it again takes about 90ms (and stopping it about 25ms), so nothing is lost by stopping the container and re-starting it later.
 
-Environment variables set on the Mac don't reach the container by themselves, so `claude` passes the ones I need to `docker exec` by name:
+Environment variables from my Mac's shell aren't passed into the container automatically, so `claude` also gives `docker exec` a list of the ones that Claude should see:
 
 ```bash
--e ANTHROPIC_API_KEY -e ANTHROPIC_BASE_URL -e ANTHROPIC_AUTH_TOKEN -e ANTHROPIC_MODEL
+local -a env=(
+  -e TERM -e COLORTERM -e TERM_PROGRAM -e TERM_PROGRAM_VERSION
+  -e LC_TERMINAL -e LC_TERMINAL_VERSION -e LANG
+  -e ANTHROPIC_API_KEY -e CLAUDE_DOCKER_UPDATE -e CLAUDE_DOCKER_SESSION="$id"
+  -e ANTHROPIC_BASE_URL -e ANTHROPIC_AUTH_TOKEN -e ANTHROPIC_MODEL -e CLAUDE_CODE_SUBAGENT_MODEL
+  -e ANTHROPIC_DEFAULT_OPUS_MODEL -e ANTHROPIC_DEFAULT_SONNET_MODEL -e ANTHROPIC_DEFAULT_HAIKU_MODEL
+)
 ```
 
-`-e NAME` without a value copies the variable from my shell, and does nothing if it isn't set. So `ANTHROPIC_MODEL=... claude` works like it would on the Mac, and every session can have its own values without recreating the container. If you need another variable, add another `-e`. `claude-secure` doesn't get any of these.
+`-e` with only a name takes the value from my shell (and is ignored if it isn't set), so something like `ANTHROPIC_MODEL=... claude` works the same way as it did on the Mac. They're passed to each session rather than to the container itself, so changing one doesn't mean recreating the container, and two sessions can use different values at the same time. `claude-secure` only gets `TERM` and friends, so none of the `ANTHROPIC_*` variables work there.
 
 ## Bridges back to the Mac
 
