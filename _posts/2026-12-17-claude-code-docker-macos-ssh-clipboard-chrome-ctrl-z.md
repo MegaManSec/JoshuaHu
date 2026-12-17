@@ -38,6 +38,14 @@ The image is `node:22-bookworm` (TBD whether to upgrade) with `gh`, the Docker C
 
 The container carries a label with a hash of the image tag and the run arguments. When that changes, `claude` recreates the container, but only when no session is running in it; otherwise it prints `claude-docker: update waits until every session in claude-vm has exited` and carries on. When the last session exits, the container is stopped. Starting it again takes about 90ms (and stopping it about 25ms), so nothing is lost by stopping the container and re-starting it later.
 
+Environment variables set on the Mac don't reach the container by themselves, so `claude` passes the ones I need to `docker exec` by name:
+
+```bash
+-e ANTHROPIC_API_KEY -e ANTHROPIC_BASE_URL -e ANTHROPIC_AUTH_TOKEN -e ANTHROPIC_MODEL
+```
+
+`-e NAME` without a value copies the variable from my shell, and does nothing if it isn't set. So `ANTHROPIC_MODEL=... claude` works like it would on the Mac, and every session can have its own values without recreating the container. If you need another variable, add another `-e`. `claude-secure` doesn't get any of these.
+
 ## Bridges back to the Mac
 
 Docker Desktop makes the Mac's `127.0.0.1` reachable from containers as `host.docker.internal`. The `claude` function starts four `socat` listeners on the Mac, bound to `127.0.0.1`:
