@@ -66,7 +66,7 @@ For the technical people:
 
 The WhatsApp messages people have reported came from business accounts named "VIVA 1A IPS" (also reported as "VICA A1 IPS"), "Oftalmodiagnose", "Bliss Medical Center", "B Life" and "Cooperativa Guadalupana", on Brazilian (+55), Colombian (+57), Mexican and Guatemalan numbers. VIVA 1A IPS and Cooperativa Guadalupana are the names of a real Colombian healthcare provider and a real Guatemalan credit cooperative, so those accounts are probably hijacked, or just borrowing the names.
 
-The Hostelworld-lookalike domains are all `.com`, all registered through Key-Systems between December the 12th and 15th (often several in the same second), and all but one are behind Cloudflare; the links usually point to a `reservation.` subdomain. These are the ones known so far, with the time each was registered (in UTC):
+The Hostelworld-lookalike domains are all `.com`, all registered through Key-Systems between December the 12th and 16th (often several in the same second), and all but one are behind Cloudflare; the links usually point to a `reservation.` subdomain. These are the ones known so far, with the time each was registered (in UTC):
 
 ```
 2026-12-12 10:33:21  hosteworld-secureds[.]com
@@ -118,6 +118,8 @@ The Hostelworld-lookalike domains are all `.com`, all registered through Key-Sys
 2026-12-15 12:56:08  hostelworld-informations[.]com
 2026-12-15 12:56:08  verifus-hostelsworlsd[.]com
 2026-12-15 12:56:09  upgrads-hostelsworld[.]com
+2026-12-16 08:49:56  hostelworlds-cheksin[.]com
+2026-12-16 11:32:42  hostelworlde-aprusv[.]com
 ```
 
 The eleven marked with a `*` show scanners a "please disable your VPN" page instead of the kit.
@@ -149,6 +151,7 @@ The same kit also runs on generic-looking domains, registered from late November
 2026-12-11 18:29:57  web-guestapruvs[.]com
 2026-12-11 18:29:58  securedsguest[.]com
 2026-12-12 08:47:13  verify-guestsdetails[.]com
+2026-12-12 08:47:13  stays-secrdspays[.]com
 2026-12-12 09:01:21  guest-infostart[.]com
 2026-12-12 09:01:23  verifys-paysd[.]com
 2026-12-12 09:01:23  webstaysapruv[.]com
