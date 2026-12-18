@@ -9,7 +9,7 @@ I was right: Hostelworld was hacked.
 
 Yesterday morning, at 11:17 AM, Hostelworld told me that their investigation "has not identified Hostelworld's systems as the source". Now I'm reading an email that they've sent to their properties, which says that somebody "exploited a Hostelworld IT security weakness". Lol.
 
-For context: yesterday, [I wrote about](https://joshua.hu/hostelworld-data-breach-hacked-whatsapp-scam) the WhatsApp scam messages that Hostelworld guests all over the world have been getting since Saturday, with their real name, the real hostel they booked, and the exact dates of their stay. My guess was that the data came from Hostelworld itself, and not from hundreds of completely unrelated hostels which all happened to get hacked at the same time. Hostelworld, on the other hand, kept implying that it was the hostels.
+For context: yesterday, [I wrote about](https://joshua.hu/hostelworld-data-breach-hacked-whatsapp-scam) the WhatsApp scam messages that Hostelworld guests all over the world have been getting since Thursday, with their real name, the real hostel they booked, and the exact dates of their stay. My guess was that the data came from Hostelworld itself, and not from hundreds of completely unrelated hostels which all happened to get hacked at the same time. Hostelworld, on the other hand, kept implying that it was the hostels.
 
 Anyway, here's the email:
 
@@ -48,7 +48,7 @@ Hostelworld or from your hostel.
 Guests may contact you about this.
 ```
 
-Guests *may* receive messages? They've been receiving them since Saturday! And guests *may* contact the hostels about it? By Sunday, hostels were already telling me about it.
+Guests *may* receive messages? They've been receiving them since Thursday! And guests *may* contact the hostels about it? By Sunday, hostels were already telling me about it.
 
 And the rest of it:
 
@@ -142,7 +142,7 @@ caused.
 The Hostelworld Team
 ```
 
-Same "within hours", and still not a word about *when*. But now they also "acted swiftly to identify and resolve the issue". Swiftly? The scam messages started on Saturday, one of their own security engineers had no idea about it on Sunday night, and on Tuesday morning their customer service was still telling me that it wasn't them (more on both of those below).
+Same "within hours", and still not a word about *when*. But now they also "acted swiftly to identify and resolve the issue". Swiftly? The scam messages started on Thursday, one of their own security engineers had no idea about it on Sunday night, and on Tuesday morning their customer service was still telling me that it wasn't them (more on both of those below).
 
 And again, there's only a "possibility" of getting a scam message. There's nothing about the fact that people have already been getting them for days, which is something I'd want to know if I'd just been asked to "confirm" my booking.
 
@@ -215,10 +215,13 @@ And to top it all off, the security engineer un-added me on LinkedIn yesterday e
 So, all of that in order (times are CET):
 
 - **Thursday, December the 10th:** somebody exploits the "weakness", according to Hostelworld.
-- **Saturday the 12th:** guests start getting the WhatsApp messages, and the first Hostelworld-lookalike domains get registered.
+- **Thursday the 10th, evening:** the first known WhatsApp message reaches a guest.
+- **Friday the 11th, 2:40 AM:** that guest reports it to Hostelworld's customer service, who reply that afternoon that they'll be "investigating the message you received fully".
+- **Saturday the 12th:** the first Hostelworld-lookalike domains get registered.
 - **Sunday the 13th, 9:28 PM:** I message one of Hostelworld's security engineers on LinkedIn, who asks for "a bit of context".
 - **Sunday the 13th, 11:10 PM:** "I'll start an investigation on our side".
 - **Monday the 14th, 1:48 AM:** I email everything I have to their security team. Nothing.
+- **Monday the 14th, 10:12 AM:** customer service tells that guest that "the Hostelworld platform and systems have not been compromised", and that they've had the hostel change its passwords.
 - **Tuesday the 15th, 1:24 AM:** I publish [the first post](https://joshua.hu/hostelworld-data-breach-hacked-whatsapp-scam).
 - **Tuesday the 15th, morning:** the CEO steps down, with immediate effect.
 - **Tuesday the 15th, 11:17 AM:** customer service tells me that their investigation "has not identified Hostelworld's systems as the source".
