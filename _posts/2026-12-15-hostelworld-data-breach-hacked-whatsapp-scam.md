@@ -71,6 +71,7 @@ The Hostelworld-lookalike domains are all `.com`, all registered through Key-Sys
 ```
 2026-12-12 10:33:21  hosteworld-secureds[.]com
 2026-12-12 10:33:21  hostlworld-guestdetails[.]com
+2026-12-12 10:33:21  wordhost-infos[.]com
 2026-12-12 13:43:43  updates-hostelwords[.]com
 2026-12-12 13:43:43  hostelsworksecured[.]com
 2026-12-12 13:43:44  hostelsword-secured[.]com
@@ -82,10 +83,13 @@ The Hostelworld-lookalike domains are all `.com`, all registered through Key-Sys
 2026-12-13 09:10:15  hostelworld-sitesguest[.]com
 2026-12-13 09:10:20  hostelworld-pagesd[.]com
 2026-12-13 09:10:21  hostelworlds-info[.]com
+2026-12-13 09:23:04  hotselworld-guestvinf[.]com
 2026-12-13 09:23:05  hostelworld-webdetails[.]com
 2026-12-13 09:23:05  hostelsword-infos[.]com
+2026-12-13 09:23:05  hostelsworls-conflrms[.]com
 2026-12-13 09:23:56  hostelwords-detailsguest[.]com
 2026-12-13 12:41:11  hostelword-guestaprus[.]com
+2026-12-13 12:41:11  hostelsword-verifu[.]com
 2026-12-13 12:41:12  hostelword-confirms[.]com
 2026-12-13 12:41:12  hostelwords-updatsinfo[.]com
 2026-12-13 13:04:25  hostelworld-infopage[.]com *
@@ -118,8 +122,14 @@ The Hostelworld-lookalike domains are all `.com`, all registered through Key-Sys
 2026-12-15 12:56:08  hostelworld-informations[.]com
 2026-12-15 12:56:08  verifus-hostelsworlsd[.]com
 2026-12-15 12:56:09  upgrads-hostelsworld[.]com
+2026-12-16 08:49:55  hostelworlds-guestrs[.]com
+2026-12-16 08:49:55  hostelworwld-arriavals[.]com
 2026-12-16 08:49:56  hostelworlds-cheksin[.]com
 2026-12-16 11:32:42  hostelworlde-aprusv[.]com
+2026-12-16 11:32:42  hostelworlds-protecs[.]com
+2026-12-16 11:32:42  hostleworld-confirms[.]com
+2026-12-16 14:35:21  hostelworlds-pyments[.]com
+2026-12-16 14:35:43  hostelword-webupdtas[.]com
 ```
 
 The eleven marked with a `*` show scanners a "please disable your VPN" page instead of the kit.
@@ -135,26 +145,43 @@ The same kit also runs on generic-looking domains, registered from late November
 2026-12-04 08:12:18  guest-dash[.]com
 2026-12-07 19:08:59  prearrival-guest-app[.]com
 2026-12-08 13:22:44  guest-arrival-access[.]com
+2026-12-09 12:04:24  arrival-guest-desk[.]com
 2026-12-09 15:12:38  verifusrooms[.]com
+2026-12-09 15:12:38  roomupsites[.]com
+2026-12-09 15:12:41  guestconfirmr[.]com
 2026-12-09 19:02:15  info-apruvsconirm[.]com
 2026-12-09 19:02:16  confirmspaysoners[.]com
 2026-12-09 19:02:16  updguest-visions[.]com
 2026-12-10 11:37:53  preconfirm-stays[.]com
 2026-12-10 11:37:53  rooms-confirmsid[.]com
 2026-12-10 11:38:00  repayusconfrimars[.]com
+2026-12-10 11:38:00  updatesguestsecurd[.]com
 2026-12-10 11:39:05  staysguestapruvs[.]com
+2026-12-10 15:05:48  guest-portal-digital[.]com
 2026-12-10 15:05:49  portal-guest-arrival[.]com
+2026-12-10 15:05:50  gueststay-arrival[.]com
+2026-12-10 15:05:51  arrival-upres-guest[.]com
+2026-12-10 15:56:18  prearrival-guest-guide[.]com
 2026-12-10 19:25:40  sites-updatesguest[.]com
 2026-12-10 19:25:41  finalcheksin[.]com
 2026-12-10 19:25:41  stays-preconfirms[.]com
+2026-12-10 19:25:41  webstayspusy[.]com
+2026-12-11 17:02:16  rents-payustays[.]com
+2026-12-11 17:02:16  visionpaysid[.]com
 2026-12-11 18:29:57  guestwestays[.]com
 2026-12-11 18:29:57  web-guestapruvs[.]com
+2026-12-11 18:29:57  opentickets-confirms[.]com
+2026-12-11 18:29:57  stays-cheksins[.]com
 2026-12-11 18:29:58  securedsguest[.]com
+2026-12-12 08:47:05  update-guestline[.]com
 2026-12-12 08:47:13  verify-guestsdetails[.]com
 2026-12-12 08:47:13  stays-secrdspays[.]com
 2026-12-12 09:01:21  guest-infostart[.]com
+2026-12-12 09:01:22  joinspaysoutsinfs[.]com
 2026-12-12 09:01:23  verifys-paysd[.]com
 2026-12-12 09:01:23  webstaysapruv[.]com
+2026-12-12 09:01:23  confirmat-datsline[.]com
+2026-12-12 10:10:06  prearrival-checkin-guest[.]com
 2026-12-13 07:03:22  travelexplore-tw[.]com
 ```
 
