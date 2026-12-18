@@ -186,6 +186,16 @@ And it wasn't just me. Properties which had emailed Hostelworld about this got t
 
 So, either the investigation really hadn't found anything by yesterday morning, or it had, and customer service was sending this out anyway. I honestly don't know which one is worse. I don't blame the person who replied to me, who was presumably just told what to say; I'd love to know who told them to say it, though.
 
+**Update (December the 17th):** customer service wrote back again:
+
+| <img src="/files/hw-customer-service-followup.png" alt="Email from Hostelworld Customer Service, dated December 17, 2026, 10:06 GMT, saying that when they last wrote, their logs showed no evidence of unauthorised access on Hostelworld's own systems, and that their investigation has since identified a security incident on Hostelworld systems (agent's name redacted)" width="800"> |
+|:--:|
+| *It was us. Definitely. Now we know!* |
+
+> When I last wrote to you, our logs showed no evidence of unauthorised access on Hostelworld's own systems, and our understanding at the time was that there was a possibility the activity could be linked to data breaches affecting several channel managers [...]
+
+So the investigation really hadn't found anything by Tuesday morning, five days after the hack. If they then fixed it "within hours" of finding it, the hole was presumably open until Tuesday.
+
 ---
 
 And then there's the rest of yesterday, because apparently all of that wasn't enough.
@@ -214,6 +224,7 @@ So, all of that in order (times are CET):
 - **Tuesday the 15th, 11:17 AM:** customer service tells me that their investigation "has not identified Hostelworld's systems as the source".
 - **Tuesday the 15th, evening:** the security engineer un-adds me on LinkedIn, and I get to read the email which says that it was Hostelworld after all.
 - **By Wednesday the 16th:** guests have started getting emails from Hostelworld about it, too.
+- **Thursday the 17th, 11:06 AM:** customer service writes again: it was "a vulnerability" on Hostelworld's systems after all.
 
 ---
 
@@ -223,7 +234,7 @@ So, what we still don't know:
 - How many guests were affected, and how far back do the bookings go?
 - What was the "weakness"?
 
-I also (probably) got something wrong: in the first post, I guessed that some customer-support account had been compromised or bribed, because that's how these things usually go. "Exploited a Hostelworld IT security weakness" sounds more like a plain old vulnerability. But what would I know, I'm just an alleged security expert :-).
+I also (probably) got something wrong: in the first post, I guessed that some customer-support account had been compromised or bribed, because that's how these things usually go. "Exploited a Hostelworld IT security weakness" sounds more like a plain old vulnerability, and customer service now calls it exactly that. But what would I know, I'm just an alleged security expert :-).
 
 If you're a guest: ignore the messages, and if you did put your card details in, call your bank and get the card cancelled. Your name, email address and phone number are out there now, so expect more of these, and not just on WhatsApp.
 
