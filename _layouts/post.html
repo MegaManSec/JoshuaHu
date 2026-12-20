@@ -19,6 +19,7 @@ layout: default
       <div class="actions">
         <a href="#" class="toc-top">{% include icon.html name="chevron-up" %}Top</a>
         <label for="toggle-toc" class="toc-hide">{% include icon.html name="bars" %}<span class="toc-when-shown">Hide</span><span class="toc-when-hidden">Show</span></label>
+        <div class="reading-progress" hidden></div>
       </div>
       <nav class="conditional-toc" aria-label="Table of contents">
         {{ toc_content }}
@@ -26,6 +27,7 @@ layout: default
     </div>
   </div>
 {% endif %}
+<div class="reading-progress" hidden></div>
 
 <h1 class="post-title">
   {{ page.title }}
@@ -62,6 +64,28 @@ layout: default
 {% if site.data.settings.disqus.comments %}
   {% include disqus.html %}
 {% endif %}
+<script>
+(function () {
+  var article = document.querySelector('article');
+  var bars = document.querySelectorAll('.reading-progress');
+  var pending = false;
+  function update() {
+    pending = false;
+    var end = article.getBoundingClientRect().bottom + scrollY - innerHeight;
+    var progress = Math.min(1, scrollY / end);
+    bars.forEach(function (bar) {
+      bar.hidden = end < 5 * innerHeight;
+      bar.style.transform = 'scaleX(' + progress + ')';
+    });
+  }
+  function schedule() {
+    if (!pending) { pending = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', schedule, { passive: true });
+  window.addEventListener('resize', schedule);
+  update();
+})();
+</script>
 {% if toc_content and toc_content.size > 20 %}
 <script>
 (function () {
