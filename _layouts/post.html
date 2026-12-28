@@ -74,7 +74,7 @@ layout: default
     var end = article.getBoundingClientRect().bottom + scrollY - innerHeight;
     var progress = Math.min(1, scrollY / end);
     bars.forEach(function (bar) {
-      bar.hidden = end < 5 * innerHeight;
+      bar.hidden = article.offsetHeight < 5000;
       bar.style.transform = 'scaleX(' + progress + ')';
     });
   }
